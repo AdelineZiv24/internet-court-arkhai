@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+.keys/
+deploy-output.json
+deploy-err.log
+demo-state-v1-broken-deployment.json
+__pycache__/
